@@ -1,0 +1,18 @@
+{
+  "name": "movie-hub",
+  "version": "1.0.0",
+  "description": "MovieWebPro — Full-stack movie streaming & download platform",
+  "scripts": {
+    "dev": "npx kill-port 5000 && concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "install:all": "cd frontend && npm install && cd ../backend && npm install",
+    "seed": "cd backend && npm run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "kill-port": "^2.0.1"
+  },
+  "author": "MovieWebPro",
+  "license": "MIT"
+}
